@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chap_chap_shop</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#0b0f1a;color:#fff;overflow-x:hidden}
+
+/* HEADER */
+header{
+position:fixed;width:100%;top:0;display:flex;justify-content:space-between;align-items:center;
+padding:15px 40px;background:rgba(255,255,255,0.05);backdrop-filter:blur(15px);z-index:1000
+}
+header h2{color:#00e0ff}
+nav a{color:#fff;margin-left:20px;text-decoration:none;opacity:.7;transition:.3s}
+nav a:hover{opacity:1;color:#00e0ff}
+
+/* HERO */
+.hero{
+height:100vh;display:flex;justify-content:center;align-items:center;text-align:center;
+background:radial-gradient(circle at top,#00e0ff22,#000);
+}
+.hero h1{font-size:55px;background:linear-gradient(90deg,#00e0ff,#0077ff);-webkit-background-clip:text;color:transparent}
+.hero p{margin-top:10px;opacity:.7}
+.hero button{
+margin-top:25px;padding:14px 30px;border:none;border-radius:30px;
+background:linear-gradient(90deg,#00e0ff,#0077ff);color:#fff;font-weight:bold;cursor:pointer;
+box-shadow:0 0 20px #00e0ff55;transition:.3s
+}
+.hero button:hover{transform:scale(1.08)}
+
+.section{padding:100px 20px;max-width:1200px;margin:auto}
+.title{text-align:center;font-size:32px;margin-bottom:50px}
+
+/* PRODUCTS */
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px}
+.card{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.1);
+border-radius:20px;overflow:hidden;
+backdrop-filter:blur(10px);
+transition:.4s
+}
+.card:hover{transform:translateY(-12px) scale(1.03);box-shadow:0 0 25px #00e0ff33}
+.card img{width:100%;height:70%;}
+.card-content{padding:20px;text-align:center}
+.card-content p{opacity:.7;font-size:14px}
+.card-content button{
+margin-top:15px;padding:10px 20px;border:none;border-radius:25px;
+background:linear-gradient(90deg,#00e0ff,#0077ff);color:white;cursor:pointer
+}
+
+/* FEATURES */
+.feature {
+  background: linear-gradient(145deg, rgba(0,224,255,0.1), rgba(255,255,255,0.03));
+  border: 1px solid rgba(0,224,255,0.2);
+  padding: 30px 20px;
+  border-radius: 20px;
+  text-align: center;
+  transition: 0.4s;
+  position: relative;
+}
+
+.feature:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 0 25px #00e0ff55;
+}
+
+.icon {
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+.feature p {
+  opacity: 0.7;
+  font-size: 14px;
+}
+.feature:hover{transform:translateY(-5px)}
+
+/* ABOUT */
+.about{display:flex;flex-wrap:wrap;gap:40px;align-items:center}
+.about img{width:100%;max-width:500px;border-radius:20px}
+.about-text{flex:1}
+
+/* CONTACT */
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  align-items: center;
+}
+
+.contact-info {
+  flex: 1;
+}
+
+.contact-info h3 {
+  color: #00e0ff;
+  margin-bottom: 15px;
+}
+
+.contact-info p {
+  opacity: 0.7;
+  margin-bottom: 10px;
+}
+
+.contact form {
+  flex: 1;
+  background: rgba(255,255,255,0.03);
+  padding: 25px;
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+input, textarea {
+  transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+  border: 1px solid #00e0ff;
+  box-shadow: 0 0 10px #00e0ff55;
+}
+
+form button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #00e0ff55;
+}
+
+
+/* WHATSAPP BUTTON */
+.whatsapp{
+position:fixed;bottom:20px;right:20px;
+background:#25D366;color:white;padding:15px;border-radius:50%;
+font-size:20px;text-decoration:none;box-shadow:0 0 15px #25D366
+}
+
+footer{text-align:center;padding:30px;opacity:.6}
+
+@media(max-width:768px){
+.hero h1{font-size:32px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<h2>Chap_chap_shop</h2>
+<nav>
+<a href="#">Accueil</a>
+<a href="#produits">Produits</a>
+<a href="#features">Avantages</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>Pharmacie du futur</h1>
+<p>Rapide • Fiable • Moderne</p>
+<button onclick="document.getElementById('produits').scrollIntoView({behavior:'smooth'})">Explorer</button>
+</div>
+</section>
+<section class="section" id="produits">
+    <h2 class="title">Produits populaires</h2>
+  
+    <div class="products">
+  
+      <!-- DOULEUR -->
+      <div class="card">
+        <img src="WhatsApp Image 2026-04-15 at 12.54.21(1).jpeg" alt="Paracétamol">
+        <div class="card-content">
+          <h3>Paracétamol</h3>
+          <p>Antidouleur rapide</p>
+          <button onclick="commander('Paracétamol')">Commander</button>
+        </div>
+      </div>
+  
+      <div class="card">
+        <img src="WhatsApp Image 2026-04-15 at 12.54.21(2) (copie).jpeg" alt="Ibuprofène">
+        <div class="card-content">
+          <h3>Ibuprofène</h3>
+          <p>Anti-inflammatoire puissant</p>
+          <button onclick="commander('Paracétamol')">Commander</button>
+        </div>
+      </div>
+  
+      <!-- VITAMINES -->
+      <div class="card">
+        <img src="WhatsApp Image 2026-04-15 at 12.54.21(3).jpeg" alt="Vitamines">
+        <div class="card-content">
+          <h3>Vitamines C</h3>
+          <p>Renforce l’immunité</p>
+          <button onclick="commander('Paracétamol')">Commander</button>
+        </div>
+      </div>
+  
+      <div class="card">
+        <img src="WhatsApp Image 2026-04-15 at 12.54.21(4) (copie).jpeg" alt="Multivitamines">
+        <div class="card-content">
+          <h3>Multivitamines</h3>
+          <p>Énergie et vitalité</p>
+          <button onclick="commander('Paracétamol')">Commander</button>
+        </div>
+      </div>
+  
+      <!-- HYGIÈNE -->
+      <div class="card">
+        <img src="WhatsApp Image 2026-04-15 at 12.54.22(1).jpeg" alt="Gel hydroalcoolique">
+        <div class="card-content">
+          <h3>Gel Hydroalcoolique</h3>
+          <p>Protection quotidienne</p>
+          <button onclick="commander('Paracétamol')">Commander</button>
+        </div>
+      </div>
+  
+      <div class="card">
+        <img src="WhatsApp Image 2026-04-15 at 12.54.22(2).jpeg" alt="Masque médical">
+        <div class="card-content">
+          <h3>Masque médical</h3>
+          <p>Protection respiratoire</p>
+          <button onclick="commander('Paracétamol')">Commander</button>
+        </div>
+      </div>
+  
+      <!-- TOUX / GRIPPE -->
+      <div class="card">
+        <img src="WhatsApp Image 2026-04-15 at 12.54.22(3).jpeg" alt="Sirop contre la toux">
+        <div class="card-content">
+          <h3>Sirop contre la toux</h3>
+          <p>Soulage rapidement</p>
+          <button onclick="commander('Paracétamol')">Commander</button>
+        </div>
+      </div>
+  
+      <div class="card">
+        <img src="WhatsApp Image 2026-04-15 at 12.54.22(4).jpeg" alt="Thermomètre">
+        <div class="card-content">
+          <h3>Thermomètre</h3>
+          <p>Mesure précise</p>
+          <button onclick="commander('Paracétamol')">Commander</button>
+        </div>
+      </div>
+  
+      <!-- SOINS -->
+      <div class="card">
+        <img src="WhatsApp Image 2026-04-15 at 12.54.22(5).jpeg" alt="Pansements">
+        <div class="card-content">
+          <h3>Pansements</h3>
+          <p>Protection des plaies</p>
+          <button onclick="commander('Paracétamol')">Commander</button>
+        </div>
+      </div>
+  
+      <div class="card">
+        <img src="desinfectant.jpg" alt="Désinfectant">
+        <div class="card-content">
+          <h3>Désinfectant</h3>
+          <p>Nettoyage efficace</p>
+          <button onclick="commander('Paracétamol')">Commander</button>
+        </div>
+      </div>
+  
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <h2 class="title">Pourquoi nous choisir</h2>
+  
+    <div class="features">
+  
+      <div class="feature">
+        <div class="icon">🚚</div>
+        <h3>Livraison rapide</h3>
+        <p>Recevez vos produits en moins de 24h</p>
+      </div>
+  
+      <div class="feature">
+        <div class="icon">💊</div>
+        <h3>Produits certifiés</h3>
+        <p>Qualité garantie et approuvée</p>
+      </div>
+  
+      <div class="feature">
+        <div class="icon">📞</div>
+        <h3>Support 24/7</h3>
+        <p>Une équipe disponible à tout moment</p>
+      </div>
+  
+      <div class="feature">
+        <div class="icon">💳</div>
+        <h3>Paiement sécurisé</h3>
+        <p>Transactions fiables et protégées</p>
+      </div>
+  
+    </div>
+  </section>
+ 
+
+  <a href="https://wa.me/221787807844?text=Bonjour%20je%20souhaite%20des%20informations" 
+  class="whatsapp" target="_blank">
+  💬
+  </a>
+
+<footer>
+<p>© 2026 PharmaCare Ultra Premium</p>
+</footer>
+<script>
+  function commander(produit) {
+    let numero = "221787807844"; // 🔥 mets TON numéro WhatsApp ici
+  
+    let message = `Bonjour, je souhaite commander : ${produit}.
+  Pouvez-vous me confirmer le prix et la livraison ?`;
+  
+    let url = `https://wa.me/${numero}?text=${encodeURIComponent(message)}`;
+  
+    window.open(url, '_blank');
+  }
+  </script>
+
+</body>
+</html>
